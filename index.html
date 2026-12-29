@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#160b3d" />
+  <title>FunLand — Your Magical Play World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-orbit"><span>✦</span><span>✧</span><span>★</span></div>
+    <div class="loader-logo">FUN<span>LAND</span></div>
+    <p>Preparing your magical world...</p>
+    <div class="load-track"><i id="loadBar"></i></div>
+    <b id="loadPercent">0%</b>
+  </div>
+
+  <div class="scene" aria-hidden="true">
+    <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+    <div class="orbit orbit-one"><i></i></div><div class="orbit orbit-two"><i></i></div>
+    <div class="planet planet-one">✦</div><div class="planet planet-two">☾</div>
+    <div class="planet planet-three">✧</div>
+    <div class="cloud cloud-one">☁</div><div class="cloud cloud-two">☁</div>
+    <div class="starfield" id="starfield"></div>
+  </div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="FunLand home"><span class="brand-mark">✦</span> FUN<span>LAND</span></a>
+    <nav class="nav-links">
+      <a class="active" href="#home">Home</a><a href="#worlds">Explore</a><a href="#games">Games</a><a href="#challenges">Challenges</a>
+    </nav>
+    <div class="top-actions"><div class="coin-pill">🪙 <b id="coinCount">120</b></div><button class="sound-btn" id="soundBtn" aria-label="Toggle sound">♫</button><a class="profile-btn" href="#profile">My Space <span>☺</span></a></div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> A UNIVERSE FULL OF FUN</div>
+        <h1>Where every day<br>is an <span class="gradient-word">adventure!</span></h1>
+        <p class="hero-text">Explore magical worlds, play exciting mini-games, collect rewards and create your own story.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#games">Explore Games <span>➜</span></a><a class="text-btn" href="#worlds"><span class="play-icon">▶</span> Discover worlds</a></div>
+        <div class="hero-stats"><div><b>04</b><span>Magical worlds</span></div><i></i><div><b>08+</b><span>Fun activities</span></div><i></i><div><b>∞</b><span>Possibilities</span></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-halo"></div><div class="hero-orbit orbit-art-one"></div><div class="hero-orbit orbit-art-two"></div>
+        <div class="hero-planet">🌍</div><div class="hero-mascot">🦊</div>
+        <div class="float-tag tag-top">✨ Let's play!</div><div class="float-tag tag-bottom">🏆 New adventures</div>
+        <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div><div class="spark spark-c">★</div>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="worlds">
+      <div class="section-heading"><div><div class="eyebrow">PICK YOUR DESTINATION</div><h2>Explore magical <span>worlds</span></h2></div><a class="see-all" href="#games">View all worlds ↗</a></div>
+      <div class="world-grid">
+        <a class="world-card candy" href="#games"><div class="world-art">🍭</div><div class="world-info"><span class="world-label">SWEET & SPARKLY</span><h3>Candy Island</h3><p>A delicious world of surprises</p></div><span class="card-arrow">↗</span></a>
+        <a class="world-card space" href="#games"><div class="world-art">🪐</div><div class="world-info"><span class="world-label">BEYOND THE STARS</span><h3>Space World</h3><p>Discover the cosmic unknown</p></div><span class="card-arrow">↗</span></a>
+        <a class="world-card jungle" href="#games"><div class="world-art">🦋</div><div class="world-info"><span class="world-label">WILD & WONDERFUL</span><h3>Jungle World</h3><p>Meet your forest friends</p></div><span class="card-arrow">↗</span></a>
+        <a class="world-card ocean" href="#games"><div class="world-art">🐬</div><div class="world-info"><span class="world-label">UNDER THE SEA</span><h3>Ocean World</h3><p>Swim into a blue adventure</p></div><span class="card-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section-wrap games-section" id="games">
+      <div class="section-heading"><div><div class="eyebrow">READY, SET, PLAY!</div><h2>Choose your <span>game</span></h2></div><span class="section-note">Pick one and have fun ✨</span></div>
+      <div class="game-grid">
+        <article class="game-card game-memory"><div class="game-visual">🧠<span class="visual-spark">✦</span></div><div class="game-content"><span class="game-type">BRAIN BOOSTER</span><h3>Memory Match</h3><p>Find the matching pairs.</p><button class="game-btn" data-game="memory">Play now <span>→</span></button></div></article>
+        <article class="game-card game-bubble"><div class="game-visual">🫧<span class="visual-spark">✧</span></div><div class="game-content"><span class="game-type">ARCADE FUN</span><h3>Bubble Pop</h3><p>Pop bubbles and score points.</p><button class="game-btn" data-game="bubble">Play now <span>→</span></button></div></article>
+        <article class="game-card game-quiz"><div class="game-visual">🧩<span class="visual-spark">✦</span></div><div class="game-content"><span class="game-type">QUICK THINKING</span><h3>Magic Quiz</h3><p>Answer fun little questions.</p><button class="game-btn" data-game="quiz">Play now <span>→</span></button></div></article>
+        <article class="game-card game-treasure"><div class="game-visual">💎<span class="visual-spark">✧</span></div><div class="game-content"><span class="game-type">EXPLORATION</span><h3>Treasure Hunt</h3><p>Find the hidden treasures.</p><button class="game-btn" data-game="treasure">Play now <span>→</span></button></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap lower-grid" id="challenges">
+      <div class="challenge-panel"><div class="eyebrow">A LITTLE QUEST FOR TODAY</div><h2>Daily <span>challenge</span></h2><p>Complete a fun activity and collect your daily star.</p><div class="challenge-task"><span class="task-icon">🌟</span><div><b>Play any mini-game</b><small>Finish one round to earn a reward.</small></div><strong>+25 🪙</strong></div><button class="primary-btn small" id="challengeBtn">Accept challenge <span>➜</span></button></div>
+      <div class="reward-panel" id="profile"><div class="reward-top"><div><div class="eyebrow">YOUR LITTLE UNIVERSE</div><h2>My <span>progress</span></h2></div><div class="avatar">🦊</div></div><div class="level-row"><div><b>Explorer Level 1</b><small>Keep playing to level up!</small></div><strong>120 / 200 XP</strong></div><div class="xp-track"><i></i></div><div class="reward-stats"><div><b id="gamesPlayed">0</b><span>Games played</span></div><div><b id="starsEarned">0</b><span>Stars earned</span></div><div><b>01</b><span>Badges</span></div></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">✦</span> FUN<span>LAND</span></a><p>Made for curious minds and happy moments. ✨</p><span>© 2026 FunLand · Play kind, play happy.</span></footer>
+
+  <div class="modal-backdrop" id="gameModal" aria-hidden="true"><div class="game-modal"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalBody"></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
